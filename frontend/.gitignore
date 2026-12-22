@@ -1,0 +1,13 @@
+# Dependencies & build output in any app folder
+**/node_modules/
+**/dist/
+
+# Logs & env
+**/*.log
+**/.env
+**/.env.*
+
+# OS & editor
+.DS_Store
+.idea/
+.vscode/
